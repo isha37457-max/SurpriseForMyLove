@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff6a88, #ff99ac);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.subtitle {
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.comparison {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.box {
+  background: rgba(255,255,255,0.18);
+  padding: 20px;
+  border-radius: 20px;
+  width: 260px;
+}
+
+button {
+  margin-top: 25px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  border: none;
+  background: white;
+  color: #ff4f7b;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.wish {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.letter {
+  margin-top: 40px;
+  background: rgba(255,255,255,0.15);
+  padding: 20px;
+  border-radius: 20px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Heart Animation */
+.hearts::before {
+  content: "❤️ 💖 💕 💘 💗";
+  position: fixed;
+  width: 100%;
+  top: -10px;
+  animation: fall 10s linear infinite;
+  font-size: 24px;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-10px); }
+  100% { transform: translateY(110vh); }
+}
